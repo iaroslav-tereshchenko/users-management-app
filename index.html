@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+    <title>User management app</title>
+</head>
+
+<body>
+
+    <section class="form-section">
+        <h1 class="title">users app</h1>
+
+        <form class="create-user-form" data-create-user-form action="">
+            <div class="form-field">
+                <label for="userNameId" class="form-control-label">Name</label>
+                <input type="text" name="userName" id="userNameId" class="form-control" required>
+            </div>
+            <div class="form-field">
+                <label for="userCityId" class="form-control-label">City</label>
+                <input type="text" name="userCity" id="userCityId" class="form-control" required>
+            </div>
+            <div class="form-field">
+                <label for="userEmailId" class="form-control-label">Email</label>
+                <input type="email" name="userEmail" id="userEmailId" class="form-control" required>
+            </div>
+            <div class="form-field">
+                <label for="userEmailId" class="form-control-label">Images</label>
+                <select class="form-control" name="userAvatar" id="userEmailId" required>
+                    <option value="">choose a photo</option>
+                    <hr>
+                    <option
+                        value="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcScJqqxEObPBCa_30PzahJnzRoywED0Tjzaz0ITDyFK8A&s=10">
+                        Person 1</option>
+                    <option
+                        value="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQDw3oa8g-lmRGmLEzr-7PkAG5dqTxLAb8g1vC87T1krg&s=10">
+                        Person 2</option>
+                    <option
+                        value="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNYGSGXdKsitrPTKO01bs5O4HF5-gE0nIJmXlpj2wvdQ&s=10">
+                        Person 3</option>
+                </select>
+            </div>
+            <button class="form-btn">create user</button>
+        </form>
+    </section>
+
+    <hr>
+
+    <section class="users-section" data-users-section></section>
+
+    <dialog class="edit-user-dialog" data-edit-user-dialog></dialog>
+</body>
+
+</html>
